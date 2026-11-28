@@ -1,4 +1,5 @@
 /** Load docs and write the Pixi export folder: core + runtime JS, the document, the atlas PNG / JSON. */
+import { existsSync } from "node:fs";
 import { copyFile, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -42,4 +43,31 @@ export async function renderSheet(doc: ActivityDoc, out: string, scale = 3): Pro
   const big = createImage(bg.width * scale, bg.height * scale);
   stamp(big, bg, 0, 0, scale);
   await writePng(out, big);
+}
+
+/** Folder with the bundled sample documents (works from dist/ and from src/ under tsx). */
+export function samplesDir(): string {
+  let dir = path.dirname(fileURLToPath(import.meta.url));
+  for (let i = 0; i < 5; i++) {
+    const p = path.join(dir, "samples", "activities");
+    if (existsSync(p)) return p;
+    dir = path.dirname(dir);
+  }
+  return path.join(HOME, "samples", "activities");
+}
+
+/** `init`: create a workspace with activities/ (sample documents, existing files kept) and exports/. */
+export async function initWorkspace(ws: string): Promise<string[]> {
+  const out = path.join(ws, "activities");
+  await mkdir(out, { recursive: true });
+  await mkdir(path.join(ws, "exports"), { recursive: true });
+  const written: string[] = [];
+  for (const f of await readdir(samplesDir())) {
+    if (!f.endsWith(".easyactivity.json")) continue;
+    const dst = path.join(out, f);
+    if (existsSync(dst)) continue;
+    await copyFile(path.join(samplesDir(), f), dst);
+    written.push(path.relative(ws, dst));
+  }
+  return written;
 }

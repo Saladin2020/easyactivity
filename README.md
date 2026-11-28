@@ -18,6 +18,7 @@ in the Easy Items repo has the icons, crops and fishing spots).
 
 ```bash
 CLI="node /workspace/indie-studio/tools/easyactivity-cli.mjs"
+$CLI init --workspace /abs/ws         # activities/ (sample docs) + exports/; Easy Kit runs this
 $CLI info
 $CLI check --items /abs/items            # cross-check item ids against Easy Items
 $CLI crops

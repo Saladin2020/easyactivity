@@ -3,7 +3,7 @@
 import { Command } from "commander";
 import path from "node:path";
 import { Farm, FishingSession, autoplay, fishTable, hhmm, nextArrivals, ride, sail, toMin, validateDoc, daypart, type Season, type SpotKind, type Weather } from "./shared/core.js";
-import { exportPixi, itemIds, loadDoc, renderSheet } from "./lib/export.js";
+import { exportPixi, initWorkspace, itemIds, loadDoc, renderSheet } from "./lib/export.js";
 
 const prog = new Command("easyactivity").description("Farming, fishing, bus / songthaew stops, boat trips, foraging and kites for Easy Suite games").version("0.1.0");
 const docOpt = (c: Command) => c.option("--doc <file>", "easyactivity/1 document (default: the three-towns sample)");
@@ -73,6 +73,11 @@ docOpt(prog.command("export").description("Write the Pixi runtime folder").optio
   if (o.preset !== "pixi") { console.error("only --preset pixi (Godot is a known gap)"); process.exitCode = 1; return; }
   const files = await exportPixi(await loadDoc(o.doc), path.resolve(o.out));
   console.log(`exported ${files.length} files to ${o.out}: ${files.join(", ")}`);
+});
+prog.command("init").description("Create a workspace: activities/ with the sample documents (existing files kept) + exports/").option("--workspace <dir>", "workspace folder (default: EASYACTIVITY_WORKSPACE or the current folder)").action(async (o) => {
+  const ws = path.resolve(o.workspace ?? process.env.EASYACTIVITY_WORKSPACE ?? process.cwd());
+  const files = await initWorkspace(ws);
+  console.log(`workspace ${ws}: ${files.length ? files.join(", ") : "already initialised"}`);
 });
 prog.command("mcp").description("Run the MCP server (stdio; --http --port 9009)").allowUnknownOption().action(async () => { await import("./mcp/server.js"); });
 await prog.parseAsync();

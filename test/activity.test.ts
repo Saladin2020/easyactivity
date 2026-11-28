@@ -120,3 +120,18 @@ describe("forage, kite and art", () => {
     expect(painted).toBeGreaterThan(8000);
   });
 });
+
+describe("init", () => {
+  it("creates activities/ with the samples and keeps existing files", async () => {
+    const { mkdtempSync, existsSync, writeFileSync, readFileSync: rf } = await import("node:fs");
+    const { tmpdir } = await import("node:os");
+    const path = await import("node:path");
+    const { initWorkspace } = await import("../src/lib/export.js");
+    const ws = mkdtempSync(path.join(tmpdir(), "ea-init-"));
+    expect(await initWorkspace(ws)).toEqual([path.join("activities", "three_towns.easyactivity.json")]);
+    expect(existsSync(path.join(ws, "exports"))).toBe(true);
+    writeFileSync(path.join(ws, "activities", "three_towns.easyactivity.json"), "{}");
+    expect(await initWorkspace(ws)).toEqual([]);
+    expect(rf(path.join(ws, "activities", "three_towns.easyactivity.json"), "utf8")).toBe("{}");
+  });
+});

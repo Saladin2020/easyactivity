@@ -1,0 +1,719 @@
+{
+ "format": "easyactivity/1",
+ "id": "three_towns",
+ "name": {
+  "th": "กิจกรรมสามเมือง",
+  "en": "Three towns activities",
+  "ms": "Aktiviti tiga pekan"
+ },
+ "crops": [
+  {
+   "id": "morning_glory",
+   "name": {
+    "th": "ผักบุ้ง",
+    "en": "Morning glory",
+    "ms": "Kangkung"
+   },
+   "seed": "morning_glory_seeds",
+   "produce": "morning_glory",
+   "days": 2,
+   "seasons": [
+    "rainy",
+    "cool"
+   ],
+   "xp": 5,
+   "art": "leafy",
+   "yield": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "chili",
+   "name": {
+    "th": "พริก",
+    "en": "Chili",
+    "ms": "Cili"
+   },
+   "seed": "chili_seeds",
+   "produce": "chili",
+   "days": 3,
+   "seasons": [
+    "hot",
+    "rainy"
+   ],
+   "xp": 6,
+   "art": "chili",
+   "regrow": 2,
+   "yield": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "rice",
+   "name": {
+    "th": "ข้าว",
+    "en": "Rice",
+    "ms": "Padi"
+   },
+   "seed": "rice_seedlings",
+   "produce": "rice_sheaf",
+   "days": 5,
+   "seasons": [
+    "rainy"
+   ],
+   "xp": 12,
+   "art": "rice",
+   "paddy": true,
+   "yield": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "corn",
+   "name": {
+    "th": "ข้าวโพด",
+    "en": "Corn",
+    "ms": "Jagung"
+   },
+   "seed": "corn_seeds",
+   "produce": "corn",
+   "days": 4,
+   "seasons": [
+    "hot",
+    "cool"
+   ],
+   "xp": 8,
+   "art": "corn",
+   "yield": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "watermelon",
+   "name": {
+    "th": "แตงโม",
+    "en": "Watermelon",
+    "ms": "Tembikai"
+   },
+   "seed": "watermelon_seeds",
+   "produce": "watermelon",
+   "days": 5,
+   "seasons": [
+    "hot"
+   ],
+   "xp": 11,
+   "art": "melon",
+   "yield": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "lemongrass",
+   "name": {
+    "th": "ตะไคร้",
+    "en": "Lemongrass",
+    "ms": "Serai"
+   },
+   "seed": "lemongrass_cutting",
+   "produce": "lemongrass",
+   "days": 3,
+   "seasons": [
+    "hot",
+    "rainy",
+    "cool"
+   ],
+   "xp": 4,
+   "art": "grass",
+   "regrow": 1,
+   "yield": [
+    1,
+    2
+   ]
+  }
+ ],
+ "fish": [
+  {
+   "id": "tilapia",
+   "item": "pla_nin",
+   "name": {
+    "th": "ปลานิล",
+    "en": "Tilapia",
+    "ms": "Ikan tilapia"
+   },
+   "where": [
+    "canal",
+    "pier"
+   ],
+   "time": [
+    "dawn",
+    "day",
+    "dusk"
+   ],
+   "weight": 6,
+   "size": [
+    18,
+    32
+   ],
+   "power": 1,
+   "xp": 5,
+   "art": {
+    "shape": "round",
+    "body": "#6f7f92",
+    "belly": "#c9d3db",
+    "fin": "#4f5c6c",
+    "stripe": "#4a5562"
+   }
+  },
+  {
+   "id": "snakehead",
+   "item": "pla_chon",
+   "name": {
+    "th": "ปลาช่อน",
+    "en": "Snakehead",
+    "ms": "Ikan haruan"
+   },
+   "where": [
+    "canal"
+   ],
+   "time": [
+    "dawn",
+    "dusk",
+    "night"
+   ],
+   "weight": 3,
+   "size": [
+    30,
+    60
+   ],
+   "power": 3,
+   "xp": 9,
+   "art": {
+    "shape": "long",
+    "body": "#5a5a3a",
+    "belly": "#c8c49a",
+    "fin": "#3c3a24",
+    "stripe": "#2e2c1a"
+   },
+   "weather": {
+    "rain": 1.6
+   }
+  },
+  {
+   "id": "catfish",
+   "item": "pla_duk",
+   "name": {
+    "th": "ปลาดุก",
+    "en": "Walking catfish",
+    "ms": "Ikan keli"
+   },
+   "where": [
+    "canal"
+   ],
+   "time": [
+    "dusk",
+    "night"
+   ],
+   "weight": 3,
+   "size": [
+    25,
+    45
+   ],
+   "power": 2,
+   "xp": 7,
+   "art": {
+    "shape": "long",
+    "body": "#4a4048",
+    "belly": "#9a8c88",
+    "fin": "#2e282e"
+   },
+   "weather": {
+    "rain": 2,
+    "storm": 1.5
+   }
+  },
+  {
+   "id": "river_prawn",
+   "item": "kung",
+   "name": {
+    "th": "กุ้งก้ามกราม",
+    "en": "River prawn",
+    "ms": "Udang galah"
+   },
+   "where": [
+    "canal",
+    "pier"
+   ],
+   "time": [
+    "dawn",
+    "night"
+   ],
+   "weight": 2,
+   "size": [
+    12,
+    25
+   ],
+   "power": 1,
+   "xp": 6,
+   "art": {
+    "shape": "shrimp",
+    "body": "#6a8cb0",
+    "belly": "#c8d8e8",
+    "fin": "#e06030"
+   }
+  },
+  {
+   "id": "mackerel",
+   "item": "pla_tu",
+   "name": {
+    "th": "ปลาทู",
+    "en": "Short mackerel",
+    "ms": "Ikan kembung"
+   },
+   "where": [
+    "pier",
+    "sea"
+   ],
+   "time": [
+    "dawn",
+    "day"
+   ],
+   "weight": 6,
+   "size": [
+    15,
+    22
+   ],
+   "power": 2,
+   "xp": 6,
+   "art": {
+    "shape": "round",
+    "body": "#4f78a0",
+    "belly": "#d8e2ea",
+    "fin": "#34506c",
+    "stripe": "#2c4460"
+   }
+  },
+  {
+   "id": "seabass",
+   "item": "pla_kapong",
+   "name": {
+    "th": "ปลากะพงขาว",
+    "en": "Barramundi",
+    "ms": "Ikan siakap"
+   },
+   "where": [
+    "pier",
+    "sea"
+   ],
+   "time": [
+    "dawn",
+    "dusk",
+    "night"
+   ],
+   "weight": 3,
+   "size": [
+    35,
+    80
+   ],
+   "power": 4,
+   "xp": 14,
+   "art": {
+    "shape": "round",
+    "body": "#8a9aa8",
+    "belly": "#e4ecf0",
+    "fin": "#5a6a78"
+   }
+  },
+  {
+   "id": "king_mackerel",
+   "item": "pla_insee",
+   "name": {
+    "th": "ปลาอินทรี",
+    "en": "King mackerel",
+    "ms": "Ikan tenggiri"
+   },
+   "where": [
+    "sea",
+    "deep"
+   ],
+   "time": [
+    "dawn",
+    "day"
+   ],
+   "weight": 3,
+   "size": [
+    60,
+    120
+   ],
+   "power": 5,
+   "xp": 20,
+   "art": {
+    "shape": "long",
+    "body": "#4a6c96",
+    "belly": "#dce6ee",
+    "fin": "#2e4466",
+    "stripe": "#9ab0c8"
+   },
+   "minLevel": 2
+  },
+  {
+   "id": "grouper",
+   "item": "pla_kao",
+   "name": {
+    "th": "ปลาเก๋า",
+    "en": "Grouper",
+    "ms": "Ikan kerapu"
+   },
+   "where": [
+    "reef",
+    "deep"
+   ],
+   "time": [
+    "day",
+    "dusk"
+   ],
+   "weight": 3,
+   "size": [
+    30,
+    70
+   ],
+   "power": 4,
+   "xp": 16,
+   "art": {
+    "shape": "round",
+    "body": "#8a5a3a",
+    "belly": "#d8b898",
+    "fin": "#5a3a24",
+    "stripe": "#c86a3a"
+   }
+  },
+  {
+   "id": "parrotfish",
+   "item": "pla_nok_kaeo",
+   "name": {
+    "th": "ปลานกแก้ว",
+    "en": "Parrotfish",
+    "ms": "Ikan bayan"
+   },
+   "where": [
+    "reef"
+   ],
+   "time": [
+    "day"
+   ],
+   "weight": 4,
+   "size": [
+    25,
+    45
+   ],
+   "power": 2,
+   "xp": 10,
+   "art": {
+    "shape": "round",
+    "body": "#2a9a8e",
+    "belly": "#9ad8c8",
+    "fin": "#e0608a"
+   }
+  },
+  {
+   "id": "squid",
+   "item": "pla_muek",
+   "name": {
+    "th": "ปลาหมึก",
+    "en": "Squid",
+    "ms": "Sotong"
+   },
+   "where": [
+    "sea",
+    "deep",
+    "pier"
+   ],
+   "time": [
+    "night"
+   ],
+   "weight": 5,
+   "size": [
+    15,
+    35
+   ],
+   "power": 2,
+   "xp": 8,
+   "art": {
+    "shape": "squid",
+    "body": "#e8d0c8",
+    "belly": "#f8ece6",
+    "fin": "#c87a6a"
+   },
+   "weather": {
+    "clear": 1.4
+   }
+  }
+ ],
+ "spots": [
+  {
+   "id": "canal_bnd",
+   "name": {
+    "th": "คลองหน้าบ้านนาดี",
+    "en": "Ban Na Di canal"
+   },
+   "kind": "canal",
+   "town": "ban_na_di",
+   "bite": 0.55
+  },
+  {
+   "id": "pier_kb",
+   "name": {
+    "th": "ท่าเรือกำปงบุหงา",
+    "en": "Kampung Bunga pier",
+    "ms": "Jeti Kampung Bunga"
+   },
+   "kind": "pier",
+   "town": "kampung_bunga",
+   "bite": 0.5
+  },
+  {
+   "id": "open_sea",
+   "name": {
+    "th": "กลางทะเล",
+    "en": "Open sea",
+    "ms": "Laut lepas"
+   },
+   "kind": "sea",
+   "bite": 0.62
+  },
+  {
+   "id": "reef",
+   "name": {
+    "th": "แนวปะการัง",
+    "en": "Coral reef",
+    "ms": "Terumbu karang"
+   },
+   "kind": "reef",
+   "bite": 0.58
+  },
+  {
+   "id": "deep_sea",
+   "name": {
+    "th": "ทะเลลึก",
+    "en": "Deep water",
+    "ms": "Laut dalam"
+   },
+   "kind": "deep",
+   "bite": 0.45
+  }
+ ],
+ "stops": [
+  {
+   "id": "st_bnd",
+   "name": {
+    "th": "จุดจอดรถสองแถวบ้านนาดี",
+    "en": "Ban Na Di songthaew stop"
+   },
+   "town": "ban_na_di",
+   "x": 0,
+   "kind": "songthaew"
+  },
+  {
+   "id": "st_kb",
+   "name": {
+    "th": "จุดจอดรถสองแถวกำปงบุหงา",
+    "en": "Kampung Bunga songthaew stop",
+    "ms": "Hentian kampung"
+   },
+   "town": "kampung_bunga",
+   "x": 0,
+   "kind": "songthaew"
+  },
+  {
+   "id": "st_tsh",
+   "name": {
+    "th": "จุดจอดรถสองแถวตลาดซินเฮง",
+    "en": "Talat Sin Heng songthaew stop"
+   },
+   "town": "talat_sin_heng",
+   "x": 0,
+   "kind": "songthaew"
+  },
+  {
+   "id": "bus_tsh",
+   "name": {
+    "th": "ป้ายรถเมล์ตลาดซินเฮง",
+    "en": "Talat Sin Heng bus stop"
+   },
+   "town": "talat_sin_heng",
+   "x": 0,
+   "kind": "bus"
+  },
+  {
+   "id": "bus_bnd",
+   "name": {
+    "th": "ป้ายรถเมล์บ้านนาดี",
+    "en": "Ban Na Di bus stop"
+   },
+   "town": "ban_na_di",
+   "x": 0,
+   "kind": "bus"
+  },
+  {
+   "id": "pier_kb",
+   "name": {
+    "th": "ท่าเรือกำปงบุหงา",
+    "en": "Kampung Bunga pier",
+    "ms": "Jeti Kampung Bunga"
+   },
+   "town": "kampung_bunga",
+   "x": 0,
+   "kind": "pier"
+  }
+ ],
+ "routes": [
+  {
+   "id": "songthaew_1",
+   "name": {
+    "th": "รถสองแถวสาย 1 บ้านนาดี–กำปงบุหงา–ตลาดซินเฮง",
+    "en": "Songthaew line 1"
+   },
+   "kind": "songthaew",
+   "vehicle": "prop_songthaew",
+   "stops": [
+    "st_bnd",
+    "st_kb",
+    "st_tsh"
+   ],
+   "first": "06:00",
+   "last": "18:30",
+   "every": 30,
+   "hop": 20,
+   "dwell": 3,
+   "fare": 10,
+   "color": "#cc3a34"
+  },
+  {
+   "id": "bus_8",
+   "name": {
+    "th": "รถเมล์สาย 8 ตลาดซินเฮง–บ้านนาดี",
+    "en": "Bus line 8"
+   },
+   "kind": "bus",
+   "vehicle": "prop_bus_city",
+   "stops": [
+    "bus_tsh",
+    "bus_bnd"
+   ],
+   "first": "07:00",
+   "last": "19:30",
+   "every": 45,
+   "hop": 25,
+   "dwell": 3,
+   "fare": 15,
+   "color": "#f6923a"
+  }
+ ],
+ "boats": [
+  {
+   "id": "sea_trip",
+   "name": {
+    "th": "เรือออกทะเลตกปลา",
+    "en": "Sea fishing trip",
+    "ms": "Bot memancing"
+   },
+   "from": "pier_kb",
+   "spots": [
+    "open_sea",
+    "reef",
+    "deep_sea"
+   ],
+   "minutes": 40,
+   "fare": 40,
+   "from_time": "05:00",
+   "to_time": "17:30",
+   "blocked": [
+    "storm"
+   ],
+   "scene": "sea_trip"
+  }
+ ],
+ "forage": [
+  {
+   "id": "beach_kb",
+   "name": {
+    "th": "ชายหาดกำปงบุหงา",
+    "en": "Kampung Bunga beach"
+   },
+   "town": "kampung_bunga",
+   "x": 0,
+   "kind": "beach",
+   "perDay": 4,
+   "table": [
+    {
+     "item": "sea_shell",
+     "weight": 6
+    },
+    {
+     "item": "coconut",
+     "weight": 2
+    },
+    {
+     "item": "kung",
+     "weight": 1,
+     "time": [
+      "dawn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grove_bnd",
+   "name": {
+    "th": "ป่าไผ่บ้านนาดี",
+    "en": "Ban Na Di bamboo grove"
+   },
+   "town": "ban_na_di",
+   "x": 0,
+   "kind": "forest",
+   "perDay": 3,
+   "table": [
+    {
+     "item": "bamboo_shoot",
+     "weight": 4,
+     "seasons": [
+      "rainy"
+     ]
+    },
+    {
+     "item": "mushroom",
+     "weight": 3,
+     "seasons": [
+      "rainy",
+      "cool"
+     ]
+    },
+    {
+     "item": "banana",
+     "weight": 2
+    }
+   ]
+  }
+ ],
+ "kite": {
+  "wind": {
+   "clear": 0.55,
+   "cloudy": 0.6,
+   "wind": 1,
+   "fog": 0.35,
+   "rain": 0.3,
+   "storm": 0
+  },
+  "seconds": 20,
+  "reward": [
+   {
+    "item": "kite",
+    "at": 0.7
+   }
+  ]
+ }
+}
